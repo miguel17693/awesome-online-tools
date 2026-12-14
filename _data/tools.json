@@ -56,6 +56,14 @@
     "url": "https://imagemerger.org"
   },
   {
+    "name": "Kitnuv EXIF Remover",
+    "url": "https://kitnuv.com/en/remove-exif.html",
+    "description": "Preview GPS and camera metadata, then remove metadata from JPEG and PNG photos in the browser without uploading them.",
+    "category": "Image Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Finance Tools",
     "description": "Work out a selling price that covers costs and marketplace fees and reaches a target margin.",
     "featured": false,
